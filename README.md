@@ -88,7 +88,7 @@ Federal University of Pernambuco (UFPE) - Center for Informatics (CIn), Recife, 
 Issued: Sep 2026 · Expires: Sep 2029 · [View credential](https://www.credly.com/badges/63d8cd2b-c8c2-4403-80c8-cd84c3bcd447)
 
 **Professional Cloud Architect** - Google Cloud\
-Issued: Oct 2024 · Expires: Oct 2026 · [View credential](https://www.credly.com/badges/65551f1b-6430-40d8-8ee4-c5b54bfcc9f9)
+Issued: Oct 2024 · Expires: Oct 2027 · [View credential](https://www.credly.com/badges/65551f1b-6430-40d8-8ee4-c5b54bfcc9f9)
 
 **Google Cybersecurity Professional Certificate** - Google\
 Duration: 266 hours · Completed: Apr 2025 - Feb 2026 · [View credential](https://www.coursera.org/account/accomplishments/professional-cert/32CLHQWXAUN0)
