@@ -39,7 +39,13 @@ jobs:
       - name: Validate Google site integrations
         run: |
           grep -Fq '<meta name="google-site-verification" content="R0WyD-t14KkFu4UXwod7cX2yoJ3RdtY329ab61V2_bg" />' _site/index.html
-          grep -Fq 'G-WXEX4KF4T8' _site/index.html
+          grep -Fq 'const measurementId = "G-WXEX4KF4T8";' _site/index.html
+          grep -Fq 'https://www.googletagmanager.com/gtag/js?id=' _site/index.html
+          grep -Fq "gtag('config', measurementId);" _site/index.html
+          if grep -Fq 'https://www.google-analytics.com/analytics.js' _site/index.html; then
+            echo 'Legacy Universal Analytics script detected.' >&2
+            exit 1
+          fi
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
